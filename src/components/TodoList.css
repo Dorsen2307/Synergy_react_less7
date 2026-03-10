@@ -1,0 +1,46 @@
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+}
+
+/* элемент задачи */
+.todo-item {
+    background: #f9fafc;
+    border-radius: 18px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #eef2f6;
+    transition: 0.1s border-color;
+}
+
+.todo-item:hover {
+    border-color: #d0d9e4;
+}
+
+.todo-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+/* статусная метка */
+.status-badge {
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.3rem 1rem;
+    border-radius: 40px;
+    background: #abeda2;
+    color: #365533;
+    letter-spacing: 0.01em;
+    transition: 0.1s;
+    text-transform: lowercase;
+}
+
+.status-badge.inactive {
+    background: #fa8686;
+    color: #701a1a;
+}
